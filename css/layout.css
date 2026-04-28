@@ -1,0 +1,119 @@
+/* ============================================================
+   LAYOUT — estructura y responsive (mobile-first)
+   ============================================================ */
+
+/* --- Header ------------------------------------------------ */
+.header {
+  background-color: var(--color-blanco);
+  border-bottom: 1px solid var(--color-borde);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: var(--espaciado) var(--espaciado-md);
+}
+
+.header__contenedor {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- Navegacion -------------------------------------------- */
+.nav__lista {
+  display: flex;
+  gap: var(--espaciado);
+}
+
+/* --- Hero -------------------------------------------------- */
+.hero {
+  background: linear-gradient(
+    135deg,
+    var(--color-fondo-hero) 0%,
+    var(--color-primario) 100%
+  );
+  padding: var(--espaciado-xxl) var(--espaciado-md);
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Mobile: 1 columna */
+.hero__contenedor {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espaciado-xl);
+  align-items: center;
+}
+
+.hero__estadisticas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espaciado);
+}
+
+/* --- Caracteristicas -------------------------------------- */
+.caracteristicas {
+  background-color: var(--color-blanco);
+}
+
+.caracteristicas__contenedor {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+}
+
+/* Mobile: 1 columna */
+.caracteristicas__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espaciado-md);
+  margin-top: var(--espaciado-lg);
+}
+
+/* --- Contacto --------------------------------------------- */
+.contacto {
+  background-color: var(--color-fondo);
+}
+
+.contacto__contenedor {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+/* --- Footer ----------------------------------------------- */
+.footer__contenedor {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+}
+
+/* ============================================================
+   RESPONSIVE — Desktop (min-width: 768px)
+   ============================================================ */
+@media (min-width: 768px) {
+  /* Hero: 2 columnas — contenido + estadisticas */
+  .hero__contenedor {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  h1 {
+    font-size: var(--fuente-xxl);
+  }
+
+  /* Caracteristicas: 3 columnas */
+  .caracteristicas__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Seccion con mas respiro en desktop */
+  section {
+    padding: var(--espaciado-xxl) var(--espaciado-lg);
+  }
+
+  .header {
+    padding: var(--espaciado) var(--espaciado-lg);
+  }
+}

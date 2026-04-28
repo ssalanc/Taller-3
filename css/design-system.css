@@ -1,0 +1,490 @@
+/* ============================================================
+   DESIGN SYSTEM PAGE — estilos exclusivos de la pantalla DS
+   ============================================================ */
+
+:root {
+  --ds-alto-header: 3.75rem;
+}
+
+/* Evita overflow horizontal en toda la página */
+.ds-pagina {
+  overflow-x: hidden;
+}
+
+.ds-pagina h1,
+.ds-pagina h2,
+.ds-pagina h3 {
+  color: var(--color-texto);
+}
+
+.ds-pagina section {
+  padding: 0;
+}
+
+/* ---- HEADER ---- */
+.ds-header {
+  min-height: var(--ds-alto-header);
+  background-color: var(--color-fondo-hero);
+  padding: var(--espaciado-sm) var(--espaciado-md);
+  display: flex;
+  align-items: center;
+  gap: var(--espaciado-sm);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  overflow: hidden;
+}
+
+.ds-header__marca {
+  font-size: var(--fuente-base);
+  font-weight: 800;
+  color: var(--color-blanco);
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+/* Ocultos en mobile */
+.ds-header__separador,
+.ds-header__titulo {
+  display: none;
+}
+
+.ds-header__version {
+  background-color: var(--color-acento);
+  color: var(--color-blanco);
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 100px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ds-header__volver {
+  margin-left: auto;
+  font-size: var(--fuente-sm);
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.65);
+  padding: var(--espaciado-sm) var(--espaciado);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radio);
+  transition: var(--transicion);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ds-header__volver:hover {
+  color: var(--color-blanco);
+  border-color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* ---- LAYOUT PRINCIPAL — Flexbox ---- */
+.ds-layout {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  min-height: calc(100vh - var(--ds-alto-header));
+}
+
+/* Sidebar oculto en mobile */
+.ds-sidebar {
+  display: none;
+  flex-shrink: 0;
+  width: 220px;
+  border-right: 1px solid var(--color-borde);
+  background-color: var(--color-blanco);
+}
+
+.ds-contenido {
+  flex: 1;
+  min-width: 0;              /* evita que flex desborde */
+  padding: var(--espaciado-xl) var(--espaciado-md);
+  overflow-x: hidden;
+}
+
+/* ---- SIDEBAR NAV ---- */
+.ds-nav {
+  padding: var(--espaciado-md) 0;
+}
+
+.ds-nav__grupo-titulo {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-texto-suave);
+  padding: var(--espaciado-md) var(--espaciado-md) var(--espaciado-sm);
+  margin-top: var(--espaciado-sm);
+}
+
+.ds-nav__enlace {
+  display: block;
+  font-size: var(--fuente-sm);
+  color: var(--color-texto-suave);
+  padding: var(--espaciado-sm) var(--espaciado-md);
+  transition: var(--transicion);
+  border-left: 3px solid transparent;
+}
+
+.ds-nav__enlace:hover {
+  color: var(--color-primario);
+  background-color: var(--color-fondo);
+  border-left-color: var(--color-primario);
+}
+
+.ds-nav__enlace--sub {
+  padding-left: calc(var(--espaciado-md) + var(--espaciado-sm));
+  font-size: 0.8rem;
+}
+
+/* ---- SECCIONES ---- */
+.ds-seccion {
+  padding-bottom: var(--espaciado-xl);
+  margin-bottom: var(--espaciado-xl);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.ds-seccion:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.ds-seccion__titulo {
+  font-size: var(--fuente-xl);
+  font-weight: 800;
+  color: var(--color-texto);
+  margin-bottom: var(--espaciado-sm);
+}
+
+.ds-seccion__desc {
+  color: var(--color-texto-suave);
+  font-size: var(--fuente-md);
+  margin-bottom: var(--espaciado-lg);
+  border-bottom: 1px solid var(--color-borde);
+  padding-bottom: var(--espaciado-lg);
+}
+
+.ds-subseccion {
+  margin-bottom: var(--espaciado-xl);
+}
+
+.ds-subseccion__titulo {
+  font-size: var(--fuente-base);
+  font-weight: 700;
+  color: var(--color-texto);
+  padding-bottom: var(--espaciado-sm);
+  margin-bottom: var(--espaciado-md);
+  border-bottom: 2px solid var(--color-borde);
+}
+
+/* ---- TOKEN CODE ---- */
+.ds-token {
+  font-family: "Cascadia Code", "Fira Code", "Courier New", monospace;
+  font-size: 0.78rem;
+  background-color: var(--color-fondo);
+  color: var(--color-secundario);
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid var(--color-borde);
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* ---- COLORES — Flexbox ---- */
+.ds-grilla-colores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaciado);
+}
+
+.ds-color {
+  flex: 1 1 140px;
+  min-width: 140px;
+  max-width: 200px;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+
+.ds-color__muestra {
+  height: 72px;
+}
+
+.ds-color__info {
+  padding: var(--espaciado-sm) var(--espaciado);
+  background-color: var(--color-blanco);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-xs);
+}
+
+.ds-color__nombre {
+  font-size: var(--fuente-sm);
+  font-weight: 700;
+  color: var(--color-texto);
+}
+
+.ds-color__hex {
+  font-family: "Cascadia Code", "Fira Code", "Courier New", monospace;
+  font-size: 0.75rem;
+  color: var(--color-texto-suave);
+}
+
+/* ---- TIPOGRAFIA — Flexbox ---- */
+.ds-tipo-escala {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-sm);
+}
+
+.ds-tipo-fila {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-sm);
+  padding: var(--espaciado-md);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  background-color: var(--color-blanco);
+  overflow: hidden;
+}
+
+.ds-tipo-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--espaciado-sm);
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.ds-tipo-valor {
+  font-size: var(--fuente-sm);
+  color: var(--color-texto-suave);
+}
+
+.ds-tipo-texto {
+  color: var(--color-texto);
+  margin: 0;
+  line-height: 1.2;
+  font-weight: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+/* ---- ESPACIADO — Flexbox ---- */
+.ds-espaciado-lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-sm);
+}
+
+.ds-espacio-fila {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--espaciado-sm);
+  padding: var(--espaciado-sm) 0;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.ds-espacio-fila .ds-token {
+  flex: 0 0 auto;
+  min-width: 160px;
+}
+
+.ds-espacio-px {
+  flex: 0 0 auto;
+  font-size: var(--fuente-sm);
+  color: var(--color-texto-suave);
+  font-family: monospace;
+  min-width: 80px;
+}
+
+.ds-espacio-barra {
+  flex: 1;
+  height: 20px;
+  background-color: var(--color-primario);
+  border-radius: var(--radio);
+  opacity: 0.25;
+  min-width: 4px;
+  max-width: 320px;
+}
+
+/* ---- EFECTOS — Flexbox ---- */
+.ds-efectos-grilla {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaciado-lg);
+}
+
+.ds-efecto-caja {
+  flex: 1 1 200px;
+  background-color: var(--color-blanco);
+  border-radius: var(--radio-lg);
+  padding: var(--espaciado-lg);
+}
+
+.ds-efecto-etiqueta {
+  font-size: var(--fuente-sm);
+  font-weight: 700;
+  color: var(--color-texto);
+  margin-bottom: var(--espaciado-sm);
+  display: block;
+}
+
+.ds-radio-fila {
+  display: flex;
+  gap: var(--espaciado-lg);
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.ds-radio-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espaciado-sm);
+}
+
+.ds-radio-cuadro {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(37, 99, 235, 0.15);
+  border: 2px solid var(--color-primario);
+}
+
+/* ---- COMPONENTES DEMO ---- */
+.ds-demo {
+  background-color: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  padding: var(--espaciado-lg);
+  margin-bottom: var(--espaciado-md);
+  overflow: hidden;
+}
+
+.ds-demo__etiqueta {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-texto-suave);
+  margin-bottom: var(--espaciado-md);
+}
+
+.ds-demo__fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaciado);
+  align-items: center;
+}
+
+.boton--deshabilitado {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.boton--contorno {
+  background-color: transparent;
+  color: var(--color-primario);
+  border: 2px solid var(--color-primario);
+}
+
+.boton--contorno:hover {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+/* ---- TABLA — scroll horizontal contenido ---- */
+.ds-tabla-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radio-lg);
+  border: 1px solid var(--color-borde);
+}
+
+.ds-tabla {
+  width: 100%;
+  min-width: 480px;           /* permite scroll interno sin romper la página */
+  border-collapse: collapse;
+  font-size: var(--fuente-sm);
+  background-color: var(--color-blanco);
+}
+
+.ds-tabla th {
+  background-color: var(--color-fondo);
+  padding: var(--espaciado-sm) var(--espaciado);
+  text-align: left;
+  font-weight: 700;
+  color: var(--color-texto);
+  border-bottom: 2px solid var(--color-borde);
+  white-space: nowrap;
+}
+
+.ds-tabla td {
+  padding: var(--espaciado-sm) var(--espaciado);
+  color: var(--color-texto-suave);
+  border-bottom: 1px solid var(--color-borde);
+  vertical-align: top;
+}
+
+.ds-tabla tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (min-width: 768px) {
+  .ds-header {
+    padding: 0 var(--espaciado-lg);
+    gap: var(--espaciado-md);
+  }
+
+  .ds-header__marca {
+    font-size: var(--fuente-md);
+  }
+
+  .ds-header__separador,
+  .ds-header__titulo {
+    display: inline;
+  }
+
+  .ds-sidebar {
+    display: block;
+    position: sticky;
+    top: var(--ds-alto-header);
+    height: calc(100vh - var(--ds-alto-header));
+    overflow-y: auto;
+  }
+
+  .ds-contenido {
+    padding: var(--espaciado-xl) var(--espaciado-lg);
+  }
+
+  /* Tipografía: en desktop la fila va horizontal */
+  .ds-tipo-fila {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .ds-tipo-meta {
+    flex: 0 0 240px;
+  }
+
+  .ds-tipo-texto {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* Token de espaciado ocupa ancho fijo en desktop */
+  .ds-espacio-fila .ds-token {
+    min-width: 180px;
+  }
+}

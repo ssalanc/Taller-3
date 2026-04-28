@@ -1,0 +1,42 @@
+/* ============================================================
+   CUSTOM PROPERTIES — unico archivo de variables globales
+   ============================================================ */
+:root {
+  /* Colores */
+  --color-primario:    #2563eb;
+  --color-secundario:  #7c3aed;
+  --color-acento:      #059669;
+  --color-fondo:       #f1f5f9;
+  --color-fondo-hero:  #0f172a;
+  --color-texto:       #1e293b;
+  --color-texto-suave: #64748b;
+  --color-blanco:      #ffffff;
+  --color-borde:       #cbd5e1;
+  --color-tarjeta:     #ffffff;
+
+  /* Espaciado */
+  --espaciado:      1rem;
+  --espaciado-xs:   0.25rem;
+  --espaciado-sm:   0.5rem;
+  --espaciado-md:   1.5rem;
+  --espaciado-lg:   2rem;
+  --espaciado-xl:   3rem;
+  --espaciado-xxl:  5rem;
+
+  /* Tipografia */
+  --fuente-familia: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --fuente-sm:      0.875rem;
+  --fuente-base:    1rem;
+  --fuente-md:      1.125rem;
+  --fuente-lg:      1.5rem;
+  --fuente-xl:      2rem;
+  --fuente-xxl:     2.75rem;
+
+  /* Otros */
+  --radio:        0.5rem;
+  --radio-lg:     1rem;
+  --sombra:       0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --sombra-lg:    0 10px 25px -3px rgba(0, 0, 0, 0.15);
+  --transicion:   all 0.25s ease;
+  --ancho-max:    1200px;
+}

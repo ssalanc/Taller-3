@@ -1,0 +1,208 @@
+/* ============================================================
+   COMPONENTS — selectores de clase e ID
+   ============================================================ */
+
+/* --- Logo -------------------------------------------------- */
+.header__logo {
+  font-size: var(--fuente-lg);
+  font-weight: 800;
+  color: var(--color-primario);
+  letter-spacing: -0.5px;
+}
+
+.header__logo:hover {
+  color: var(--color-secundario);
+}
+
+/* --- Nav links -------------------------------------------- */
+.nav__enlace {
+  font-size: var(--fuente-sm);
+  font-weight: 600;
+  color: var(--color-texto);
+  padding: var(--espaciado-sm) var(--espaciado);
+  border-radius: var(--radio);
+  transition: var(--transicion);
+}
+
+.nav__enlace:hover {
+  color: var(--color-primario);
+  background-color: var(--color-fondo);
+}
+
+/* --- Hero texto ------------------------------------------- */
+.hero__titulo {
+  margin-bottom: var(--espaciado-md);
+}
+
+.hero__descripcion {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: var(--fuente-md);
+  margin-bottom: var(--espaciado-lg);
+}
+
+/* --- Estadisticas hero ------------------------------------ */
+.hero__caja-stat {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radio-lg);
+  padding: var(--espaciado-md) var(--espaciado);
+  text-align: center;
+}
+
+.hero__numero {
+  display: block;
+  font-size: var(--fuente-xl);
+  font-weight: 800;
+  color: var(--color-blanco);
+  line-height: 1;
+  margin-bottom: var(--espaciado-xs);
+}
+
+.hero__etiqueta {
+  font-size: var(--fuente-sm);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* --- Titulos de seccion ----------------------------------- */
+.seccion__titulo {
+  text-align: center;
+  margin-bottom: var(--espaciado-sm);
+}
+
+.seccion__subtitulo {
+  text-align: center;
+  margin-bottom: var(--espaciado-lg);
+  font-size: var(--fuente-md);
+}
+
+/* --- Tarjeta ---------------------------------------------- */
+.tarjeta {
+  background-color: var(--color-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  padding: var(--espaciado-lg);
+  box-shadow: var(--sombra);
+  transition: var(--transicion);
+}
+
+.tarjeta:hover {
+  box-shadow: var(--sombra-lg);
+  transform: translateY(-3px);
+}
+
+.tarjeta__titulo {
+  margin-bottom: var(--espaciado-sm);
+}
+
+.tarjeta__texto {
+  font-size: var(--fuente-sm);
+  margin-bottom: 0;
+}
+
+/* --- Botones (clase base + modificador) ------------------- */
+.boton {
+  display: inline-block;
+  padding: var(--espaciado) var(--espaciado-lg);
+  border-radius: var(--radio);
+  font-weight: 700;
+  font-size: var(--fuente-base);
+  transition: var(--transicion);
+  text-align: center;
+  cursor: pointer;
+  border: none;
+}
+
+.boton--primario {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+.boton--primario:hover {
+  background-color: var(--color-secundario);
+  color: var(--color-blanco);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-lg);
+}
+
+.boton--primario:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+}
+
+/* --- Formulario ------------------------------------------- */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-md);
+  margin-top: var(--espaciado-lg);
+}
+
+.formulario__grupo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-sm);
+}
+
+.formulario__etiqueta {
+  font-size: var(--fuente-sm);
+  font-weight: 700;
+  color: var(--color-texto);
+}
+
+.formulario__input {
+  padding: var(--espaciado);
+  border: 2px solid var(--color-borde);
+  border-radius: var(--radio);
+  background-color: var(--color-blanco);
+  color: var(--color-texto);
+  transition: var(--transicion);
+}
+
+.formulario__input:focus {
+  outline: none;
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.formulario__input::placeholder {
+  color: var(--color-borde);
+}
+
+/* --- Footer texto ----------------------------------------- */
+.footer__texto {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: var(--fuente-sm);
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   ID SELECTORS
+   ============================================================ */
+
+/* Boton de envio del formulario */
+#btn-enviar {
+  background-color: var(--color-acento);
+  color: var(--color-blanco);
+  width: 100%;
+  padding: var(--espaciado-md) var(--espaciado-lg);
+  font-size: var(--fuente-md);
+  border-radius: var(--radio);
+  font-weight: 700;
+  transition: var(--transicion);
+}
+
+#btn-enviar:hover {
+  background-color: var(--color-primario);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-lg);
+}
+
+#btn-enviar:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+}
+
+/* Seccion de contacto destacada con borde superior de color */
+#contacto {
+  border-top: 4px solid var(--color-primario);
+}

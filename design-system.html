@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaMind Design System — tokens, componentes y guía de estilos">
+  <title>NovaMind — Design System</title>
+
+  <!-- Orden de carga: variables → base → componentes → DS específico -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/design-system.css">
+</head>
+
+<!-- La clase ds-pagina resetea los overrides de base.css para fondo claro -->
+<body class="ds-pagina">
+
+  <!-- =====================================================
+       HEADER DEL DESIGN SYSTEM
+  ====================================================== -->
+  <header class="ds-header" role="banner">
+    <span class="ds-header__marca">NovaMind</span>
+    <span class="ds-header__separador" aria-hidden="true">/</span>
+    <span class="ds-header__titulo">Design System</span>
+    <span class="ds-header__version" aria-label="Versión 1.0">v1.0</span>
+    <a href="index.html" class="ds-header__volver" aria-label="Volver al sitio principal">Volver al sitio</a>
+  </header>
+
+  <!-- =====================================================
+       LAYOUT: sidebar + contenido
+  ====================================================== -->
+  <div class="ds-layout">
+
+    <!-- SIDEBAR (solo visible en desktop) -->
+    <aside class="ds-sidebar" aria-label="Navegación del design system">
+      <nav class="ds-nav">
+
+        <span class="ds-nav__grupo-titulo">Custom Properties</span>
+        <a href="#colores"     class="ds-nav__enlace ds-nav__enlace--sub">Colores</a>
+        <a href="#tipografia"  class="ds-nav__enlace ds-nav__enlace--sub">Tipografía</a>
+        <a href="#espaciado"   class="ds-nav__enlace ds-nav__enlace--sub">Espaciado</a>
+        <a href="#efectos"     class="ds-nav__enlace ds-nav__enlace--sub">Efectos</a>
+
+        <span class="ds-nav__grupo-titulo">Componentes</span>
+        <a href="#botones"     class="ds-nav__enlace ds-nav__enlace--sub">Botones</a>
+        <a href="#tarjetas"    class="ds-nav__enlace ds-nav__enlace--sub">Tarjetas</a>
+        <a href="#formularios" class="ds-nav__enlace ds-nav__enlace--sub">Formularios</a>
+
+        <span class="ds-nav__grupo-titulo">CSS</span>
+        <a href="#selectores"  class="ds-nav__enlace ds-nav__enlace--sub">Selectores</a>
+        <a href="#responsive"  class="ds-nav__enlace ds-nav__enlace--sub">Responsive</a>
+
+      </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="ds-contenido" id="contenido-principal">
+
+      <!-- ================================================
+           SECCIÓN: CUSTOM PROPERTIES — COLORES
+      ================================================= -->
+      <section class="ds-seccion" id="colores" aria-labelledby="titulo-colores">
+        <h2 id="titulo-colores" class="ds-seccion__titulo">Colores</h2>
+        <p class="ds-seccion__desc">
+          Todos los tokens de color definidos en <code class="ds-token">css/variables.css</code>.
+          Usar siempre la variable, nunca el valor hexadecimal directo en otros archivos.
+        </p>
+
+        <!-- Colores de marca -->
+        <div class="ds-subseccion">
+          <h3 class="ds-subseccion__titulo">Marca</h3>
+          <div class="ds-grilla-colores">
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-primario)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Primario</span>
+                <code class="ds-token">--color-primario</code>
+                <span class="ds-color__hex">#2563eb</span>
+              </div>
+            </div>
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-secundario)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Secundario</span>
+                <code class="ds-token">--color-secundario</code>
+                <span class="ds-color__hex">#7c3aed</span>
+              </div>
+            </div>
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-acento)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Acento</span>
+                <code class="ds-token">--color-acento</code>
+                <span class="ds-color__hex">#059669</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Colores de superficie -->
+        <div class="ds-subseccion">
+          <h3 class="ds-subseccion__titulo">Superficies y fondo</h3>
+          <div class="ds-grilla-colores">
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-fondo); border-bottom: 1px solid var(--color-borde)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Fondo</span>
+                <code class="ds-token">--color-fondo</code>
+                <span class="ds-color__hex">#f1f5f9</span>
+              </div>
+            </div>
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-fondo-hero)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Fondo Hero</span>
+                <code class="ds-token">--color-fondo-hero</code>
+                <span class="ds-color__hex">#0f172a</span>
+              </div>
+            </div>
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-blanco); border-bottom: 1px solid var(--color-borde)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Blanco</span>
+                <code class="ds-token">--color-blanco</code>
+                <span class="ds-color__hex">#ffffff</span>
+              </div>
+            </div>
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-borde)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Borde</span>
+                <code class="ds-token">--color-borde</code>
+                <span class="ds-color__hex">#cbd5e1</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Colores de texto -->
+        <div class="ds-subseccion">
+          <h3 class="ds-subseccion__titulo">Texto</h3>
+          <div class="ds-grilla-colores">
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-texto)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Texto</span>
+                <code class="ds-token">--color-texto</code>
+                <span class="ds-color__hex">#1e293b</span>
+              </div>
+            </div>
+
+            <div class="ds-color">
+              <div class="ds-color__muestra" style="background-color: var(--color-texto-suave)"></div>
+              <div class="ds-color__info">
+                <span class="ds-color__nombre">Texto suave</span>
+                <code class="ds-token">--color-texto-suave</code>
+                <span class="ds-color__hex">#64748b</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: CUSTOM PROPERTIES — TIPOGRAFÍA
+      ================================================= -->
+      <section class="ds-seccion" id="tipografia" aria-labelledby="titulo-tipo">
+        <h2 id="titulo-tipo" class="ds-seccion__titulo">Tipografía</h2>
+        <p class="ds-seccion__desc">
+          Escala tipográfica definida con variables en
+          <code class="ds-token">css/variables.css</code>.
+          La familia base es <code class="ds-token">--fuente-familia</code>.
+        </p>
+
+        <div class="ds-tipo-escala" role="list">
+
+          <div class="ds-tipo-fila" role="listitem">
+            <div class="ds-tipo-meta">
+              <code class="ds-token">--fuente-xxl</code>
+              <span class="ds-tipo-valor">2.75rem · 44px</span>
+            </div>
+            <p class="ds-tipo-texto" style="font-size: var(--fuente-xxl); font-weight: 800;">Título Principal</p>
+          </div>
+
+          <div class="ds-tipo-fila" role="listitem">
+            <div class="ds-tipo-meta">
+              <code class="ds-token">--fuente-xl</code>
+              <span class="ds-tipo-valor">2rem · 32px</span>
+            </div>
+            <p class="ds-tipo-texto" style="font-size: var(--fuente-xl); font-weight: 700;">Título de Sección</p>
+          </div>
+
+          <div class="ds-tipo-fila" role="listitem">
+            <div class="ds-tipo-meta">
+              <code class="ds-token">--fuente-lg</code>
+              <span class="ds-tipo-valor">1.5rem · 24px</span>
+            </div>
+            <p class="ds-tipo-texto" style="font-size: var(--fuente-lg); font-weight: 700;">Subtítulo</p>
+          </div>
+
+          <div class="ds-tipo-fila" role="listitem">
+            <div class="ds-tipo-meta">
+              <code class="ds-token">--fuente-md</code>
+              <span class="ds-tipo-valor">1.125rem · 18px</span>
+            </div>
+            <p class="ds-tipo-texto" style="font-size: var(--fuente-md);">Texto destacado</p>
+          </div>
+
+          <div class="ds-tipo-fila" role="listitem">
+            <div class="ds-tipo-meta">
+              <code class="ds-token">--fuente-base</code>
+              <span class="ds-tipo-valor">1rem · 16px</span>
+            </div>
+            <p class="ds-tipo-texto" style="font-size: var(--fuente-base);">Texto de cuerpo estándar</p>
+          </div>
+
+          <div class="ds-tipo-fila" role="listitem">
+            <div class="ds-tipo-meta">
+              <code class="ds-token">--fuente-sm</code>
+              <span class="ds-tipo-valor">0.875rem · 14px</span>
+            </div>
+            <p class="ds-tipo-texto" style="font-size: var(--fuente-sm);">Texto pequeño, etiquetas, metadata</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: CUSTOM PROPERTIES — ESPACIADO
+      ================================================= -->
+      <section class="ds-seccion" id="espaciado" aria-labelledby="titulo-espacio">
+        <h2 id="titulo-espacio" class="ds-seccion__titulo">Espaciado</h2>
+        <p class="ds-seccion__desc">
+          Escala de espaciado con base en <code class="ds-token">--espaciado: 1rem</code>.
+          Aplicar en <code>padding</code>, <code>margin</code> y <code>gap</code>.
+        </p>
+
+        <div class="ds-espaciado-lista" role="list">
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado-xs</code>
+            <span class="ds-espacio-px">0.25rem · 4px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado-xs)"></div>
+          </div>
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado-sm</code>
+            <span class="ds-espacio-px">0.5rem · 8px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado-sm)"></div>
+          </div>
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado</code>
+            <span class="ds-espacio-px">1rem · 16px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado)"></div>
+          </div>
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado-md</code>
+            <span class="ds-espacio-px">1.5rem · 24px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado-md)"></div>
+          </div>
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado-lg</code>
+            <span class="ds-espacio-px">2rem · 32px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado-lg)"></div>
+          </div>
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado-xl</code>
+            <span class="ds-espacio-px">3rem · 48px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado-xl)"></div>
+          </div>
+
+          <div class="ds-espacio-fila" role="listitem">
+            <code class="ds-token">--espaciado-xxl</code>
+            <span class="ds-espacio-px">5rem · 80px</span>
+            <div class="ds-espacio-barra" style="width: var(--espaciado-xxl)"></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: CUSTOM PROPERTIES — EFECTOS
+      ================================================= -->
+      <section class="ds-seccion" id="efectos" aria-labelledby="titulo-efectos">
+        <h2 id="titulo-efectos" class="ds-seccion__titulo">Efectos</h2>
+        <p class="ds-seccion__desc">
+          Sombras, radios de borde y transiciones definidas como tokens globales.
+        </p>
+
+        <!-- Sombras -->
+        <div class="ds-subseccion">
+          <h3 class="ds-subseccion__titulo">Sombras</h3>
+          <div class="ds-efectos-grilla">
+
+            <div class="ds-efecto-caja" style="box-shadow: var(--sombra)">
+              <span class="ds-efecto-etiqueta">Sombra estándar</span>
+              <code class="ds-token">--sombra</code>
+            </div>
+
+            <div class="ds-efecto-caja" style="box-shadow: var(--sombra-lg)">
+              <span class="ds-efecto-etiqueta">Sombra grande</span>
+              <code class="ds-token">--sombra-lg</code>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Radios de borde -->
+        <div class="ds-subseccion">
+          <h3 class="ds-subseccion__titulo">Radios de borde</h3>
+          <div class="ds-radio-fila">
+
+            <div class="ds-radio-item">
+              <div class="ds-radio-cuadro" style="border-radius: var(--radio)"></div>
+              <code class="ds-token">--radio</code>
+              <span class="ds-tipo-valor">0.5rem</span>
+            </div>
+
+            <div class="ds-radio-item">
+              <div class="ds-radio-cuadro" style="border-radius: var(--radio-lg)"></div>
+              <code class="ds-token">--radio-lg</code>
+              <span class="ds-tipo-valor">1rem</span>
+            </div>
+
+            <div class="ds-radio-item">
+              <div class="ds-radio-cuadro" style="border-radius: 100px"></div>
+              <code class="ds-token">100px</code>
+              <span class="ds-tipo-valor">píldora</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: COMPONENTES — BOTONES
+      ================================================= -->
+      <section class="ds-seccion" id="botones" aria-labelledby="titulo-botones">
+        <h2 id="titulo-botones" class="ds-seccion__titulo">Botones</h2>
+        <p class="ds-seccion__desc">
+          Clase base <code class="ds-token">.boton</code> más modificadores BEM.
+          El <code class="ds-token">#btn-enviar</code> del formulario usa selector de ID.
+        </p>
+
+        <!-- Variante primaria -->
+        <div class="ds-demo">
+          <span class="ds-demo__etiqueta">.boton .boton--primario</span>
+          <div class="ds-demo__fila">
+            <button class="boton boton--primario" type="button">Acción primaria</button>
+            <button class="boton boton--primario boton--deshabilitado" type="button" aria-disabled="true">Deshabilitado</button>
+          </div>
+        </div>
+
+        <!-- Variante contorno -->
+        <div class="ds-demo">
+          <span class="ds-demo__etiqueta">.boton .boton--contorno</span>
+          <div class="ds-demo__fila">
+            <button class="boton boton--contorno" type="button">Acción secundaria</button>
+          </div>
+        </div>
+
+        <!-- Selector ID -->
+        <div class="ds-demo">
+          <span class="ds-demo__etiqueta">#btn-enviar — selector de ID (acento verde)</span>
+          <div class="ds-demo__fila">
+            <button id="btn-enviar" type="button" style="width: auto;">Registrarme Ahora</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: COMPONENTES — TARJETAS
+      ================================================= -->
+      <section class="ds-seccion" id="tarjetas" aria-labelledby="titulo-tarjetas">
+        <h2 id="titulo-tarjetas" class="ds-seccion__titulo">Tarjetas</h2>
+        <p class="ds-seccion__desc">
+          Componente <code class="ds-token">.tarjeta</code> con efecto hover
+          usando <code class="ds-token">--sombra-lg</code> y
+          <code class="ds-token">--radio-lg</code>.
+        </p>
+
+        <div class="ds-demo">
+          <span class="ds-demo__etiqueta">.tarjeta — hover para ver efecto</span>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--espaciado-md);">
+
+            <article class="tarjeta">
+              <h3 class="tarjeta__titulo">Título de tarjeta</h3>
+              <p class="tarjeta__texto">Texto descriptivo del contenido de la tarjeta. Usa variables de color y espaciado.</p>
+            </article>
+
+            <article class="tarjeta">
+              <h3 class="tarjeta__titulo">Segunda tarjeta</h3>
+              <p class="tarjeta__texto">Las tarjetas tienen borde, sombra y transición al pasar el cursor.</p>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: COMPONENTES — FORMULARIOS
+      ================================================= -->
+      <section class="ds-seccion" id="formularios" aria-labelledby="titulo-form">
+        <h2 id="titulo-form" class="ds-seccion__titulo">Formularios</h2>
+        <p class="ds-seccion__desc">
+          Elementos de formulario accesibles con
+          <code class="ds-token">label</code> vinculado a cada
+          <code class="ds-token">input</code> mediante <code>for</code> / <code>id</code>.
+        </p>
+
+        <div class="ds-demo">
+          <span class="ds-demo__etiqueta">.formulario — estado normal y focus (hacer clic en el input)</span>
+
+          <form class="formulario" action="#" method="post" aria-label="Formulario de ejemplo" novalidate style="max-width: 480px;">
+
+            <div class="formulario__grupo">
+              <label for="ds-nombre" class="formulario__etiqueta">Nombre completo</label>
+              <input
+                type="text"
+                id="ds-nombre"
+                name="ds-nombre"
+                class="formulario__input"
+                placeholder="Escribe tu nombre"
+                aria-required="true"
+              >
+            </div>
+
+            <div class="formulario__grupo">
+              <label for="ds-correo" class="formulario__etiqueta">Correo electrónico</label>
+              <input
+                type="email"
+                id="ds-correo"
+                name="ds-correo"
+                class="formulario__input"
+                placeholder="tu@correo.com"
+                aria-required="true"
+              >
+            </div>
+
+            <button type="submit" id="btn-enviar" aria-label="Enviar formulario de ejemplo" style="width: auto; padding: var(--espaciado) var(--espaciado-lg);">
+              Enviar formulario
+            </button>
+
+          </form>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: SELECTORES CSS
+      ================================================= -->
+      <section class="ds-seccion" id="selectores" aria-labelledby="titulo-selectores">
+        <h2 id="titulo-selectores" class="ds-seccion__titulo">Selectores CSS</h2>
+        <p class="ds-seccion__desc">
+          El sistema usa obligatoriamente los tres tipos de selectores CSS definidos en los archivos de estilos.
+        </p>
+
+        <div class="ds-tabla-wrapper">
+        <table class="ds-tabla" aria-label="Tipos de selectores CSS usados en el proyecto">
+          <thead>
+            <tr>
+              <th scope="col">Tipo</th>
+              <th scope="col">Sintaxis</th>
+              <th scope="col">Ejemplos usados</th>
+              <th scope="col">Archivo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Etiqueta</strong></td>
+              <td><code class="ds-token">elemento</code></td>
+              <td>
+                <code class="ds-token">body</code>
+                <code class="ds-token">h1</code>
+                <code class="ds-token">p</code>
+                <code class="ds-token">a</code>
+                <code class="ds-token">input</code>
+                <code class="ds-token">section</code>
+                <code class="ds-token">footer</code>
+              </td>
+              <td><code class="ds-token">base.css</code></td>
+            </tr>
+            <tr>
+              <td><strong>Clase</strong></td>
+              <td><code class="ds-token">.nombre</code></td>
+              <td>
+                <code class="ds-token">.boton</code>
+                <code class="ds-token">.boton--primario</code>
+                <code class="ds-token">.tarjeta</code>
+                <code class="ds-token">.formulario__input</code>
+                <code class="ds-token">.nav__enlace</code>
+              </td>
+              <td><code class="ds-token">components.css</code><br><code class="ds-token">layout.css</code></td>
+            </tr>
+            <tr>
+              <td><strong>ID</strong></td>
+              <td><code class="ds-token">#nombre</code></td>
+              <td>
+                <code class="ds-token">#btn-enviar</code>
+                <code class="ds-token">#contacto</code>
+              </td>
+              <td><code class="ds-token">components.css</code></td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECCIÓN: RESPONSIVE
+      ================================================= -->
+      <section class="ds-seccion" id="responsive" aria-labelledby="titulo-resp">
+        <h2 id="titulo-resp" class="ds-seccion__titulo">Responsive</h2>
+        <p class="ds-seccion__desc">
+          Estrategia <strong>mobile-first</strong>: estilos base para móvil,
+          sobrescritos con <code class="ds-token">@media (min-width: 768px)</code>
+          para desktop. Definido en <code class="ds-token">layout.css</code>.
+        </p>
+
+        <div class="ds-tabla-wrapper">
+        <table class="ds-tabla" aria-label="Breakpoints del sistema">
+          <thead>
+            <tr>
+              <th scope="col">Breakpoint</th>
+              <th scope="col">Ancho</th>
+              <th scope="col">Cambio de layout</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Mobile (default)</strong></td>
+              <td>0px — 767px</td>
+              <td>
+                Hero: 1 columna<br>
+                Características: 1 columna<br>
+                Sidebar DS: oculto
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Desktop</strong></td>
+              <td>768px +</td>
+              <td>
+                Hero: 2 columnas (texto + estadísticas)<br>
+                Características: 3 columnas<br>
+                Sidebar DS: visible y fijo
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>

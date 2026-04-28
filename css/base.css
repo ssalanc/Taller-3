@@ -1,0 +1,89 @@
+/* ============================================================
+   BASE — selectores por etiqueta (reset + estilos globales)
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--fuente-familia);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.65;
+}
+
+h1 {
+  font-size: var(--fuente-xl);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--color-blanco);
+}
+
+h2 {
+  font-size: var(--fuente-lg);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-texto);
+}
+
+h3 {
+  font-size: var(--fuente-md);
+  font-weight: 600;
+  color: var(--color-primario);
+}
+
+p {
+  color: var(--color-texto-suave);
+  margin-bottom: var(--espaciado);
+}
+
+a {
+  color: var(--color-primario);
+  text-decoration: none;
+  transition: var(--transicion);
+}
+
+a:hover {
+  color: var(--color-secundario);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-primario);
+  outline-offset: 3px;
+  border-radius: var(--radio);
+}
+
+ul {
+  list-style: none;
+}
+
+input {
+  font-family: var(--fuente-familia);
+  font-size: var(--fuente-base);
+  width: 100%;
+}
+
+button {
+  font-family: var(--fuente-familia);
+  font-size: var(--fuente-base);
+  cursor: pointer;
+  border: none;
+}
+
+section {
+  padding: var(--espaciado-xl) var(--espaciado-md);
+}
+
+footer {
+  background-color: var(--color-fondo-hero);
+  padding: var(--espaciado-lg) var(--espaciado-md);
+  text-align: center;
+}

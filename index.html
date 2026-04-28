@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaMind — la plataforma de productividad que transforma la forma en que tu equipo trabaja y colabora.">
+  <title>NovaMind — Productividad Inteligente</title>
+
+  <!-- Orden de carga: variables primero, luego base, layout y componentes -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+  <header class="header" role="banner">
+    <div class="header__contenedor">
+      <a href="#inicio" class="header__logo" aria-label="NovaMind — ir al inicio">NovaMind</a>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="#caracteristicas" class="nav__enlace">Características</a></li>
+          <li><a href="#contacto" class="nav__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       MAIN
+  ====================================================== -->
+  <main id="inicio">
+
+    <!-- HERO — 1 col en móvil / 2 cols en desktop -->
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="hero__contenedor">
+
+        <!-- Columna izquierda: texto y CTA -->
+        <div class="hero__texto">
+          <h1 id="titulo-hero" class="hero__titulo">
+            Potencia tu productividad con NovaMind
+          </h1>
+          <p class="hero__descripcion">
+            Organiza, planifica y ejecuta proyectos con tu equipo en tiempo real.
+            Todo en un solo lugar, sin complicaciones.
+          </p>
+          <a href="#contacto" class="boton boton--primario" aria-label="Ir al formulario de registro gratuito">
+            Comenzar Gratis
+          </a>
+        </div>
+
+        <!-- Columna derecha: estadísticas (visible en desktop) -->
+        <div class="hero__estadisticas" aria-label="Estadísticas de NovaMind">
+          <div class="hero__caja-stat">
+            <span class="hero__numero">10k+</span>
+            <span class="hero__etiqueta">Equipos activos</span>
+          </div>
+          <div class="hero__caja-stat">
+            <span class="hero__numero">99%</span>
+            <span class="hero__etiqueta">Satisfacción</span>
+          </div>
+          <div class="hero__caja-stat">
+            <span class="hero__numero">4.9</span>
+            <span class="hero__etiqueta">Calificación</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CARACTERISTICAS — 1 col en móvil / 3 cols en desktop -->
+    <section class="caracteristicas" id="caracteristicas" aria-labelledby="titulo-caracteristicas">
+      <div class="caracteristicas__contenedor">
+
+        <h2 id="titulo-caracteristicas" class="seccion__titulo">Por qué elegirnos</h2>
+        <p class="seccion__subtitulo">Herramientas diseñadas para equipos que buscan resultados reales.</p>
+
+        <div class="caracteristicas__grid" role="list">
+
+          <article class="tarjeta" role="listitem">
+            <h3 class="tarjeta__titulo">Colaboración en Tiempo Real</h3>
+            <p class="tarjeta__texto">
+              Trabaja con tu equipo sin fricciones. Los cambios se sincronizan
+              al instante para que todos estén en la misma página.
+            </p>
+          </article>
+
+          <article class="tarjeta" role="listitem">
+            <h3 class="tarjeta__titulo">Analítica Avanzada</h3>
+            <p class="tarjeta__texto">
+              Visualiza el progreso de cada proyecto con reportes claros.
+              Toma decisiones basadas en datos, no en suposiciones.
+            </p>
+          </article>
+
+          <article class="tarjeta" role="listitem">
+            <h3 class="tarjeta__titulo">Automatización Inteligente</h3>
+            <p class="tarjeta__texto">
+              Automatiza las tareas repetitivas y deja que tu equipo se enfoque
+              en lo que realmente importa.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO — formulario simple -->
+    <section id="contacto" class="contacto" aria-labelledby="titulo-contacto">
+      <div class="contacto__contenedor">
+
+        <h2 id="titulo-contacto" class="seccion__titulo">Empieza hoy mismo</h2>
+        <p class="seccion__subtitulo">
+          Únete a miles de equipos que ya usan NovaMind. Es gratis.
+        </p>
+
+        <form
+          class="formulario"
+          action="#"
+          method="post"
+          aria-label="Formulario de registro"
+          novalidate
+        >
+          <!-- Input 1: Nombre -->
+          <div class="formulario__grupo">
+            <label for="nombre" class="formulario__etiqueta">
+              Nombre completo
+            </label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              class="formulario__input"
+              placeholder="Escribe tu nombre"
+              required
+              aria-required="true"
+              autocomplete="name"
+            >
+          </div>
+
+          <!-- Input 2: Correo -->
+          <div class="formulario__grupo">
+            <label for="correo" class="formulario__etiqueta">
+              Correo electrónico
+            </label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              class="formulario__input"
+              placeholder="tu@correo.com"
+              required
+              aria-required="true"
+              autocomplete="email"
+            >
+          </div>
+
+          <!-- Botón con selector de ID -->
+          <button type="submit" id="btn-enviar" aria-label="Enviar formulario de registro">
+            Registrarme Ahora
+          </button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer role="contentinfo">
+    <div class="footer__contenedor">
+      <p class="footer__texto">
+        &copy; 2026 NovaMind. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
